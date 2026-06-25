@@ -1,0 +1,14 @@
+# QGIS
+*.qgz~
+*.qgs~
+*.qgd
+.qgis/
+
+# QGIS project auto-backups / attachments
+*.gpkg-shm
+*.gpkg-wal
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/

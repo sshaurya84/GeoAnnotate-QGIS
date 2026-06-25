@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "landcover",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"fid":1,"id":1,"class":"vegetation","confidence":"high"},"geometry":{"type":"Polygon","coordinates":[[[-122.4225,37.7675],[-122.4205,37.7675],[-122.4205,37.7695],[-122.4225,37.7695],[-122.4225,37.7675]]]}},
+{"type":"Feature","properties":{"fid":2,"id":2,"class":"paved","confidence":"medium"},"geometry":{"type":"Polygon","coordinates":[[[-122.4195,37.7705],[-122.4175,37.7705],[-122.4175,37.7725],[-122.4195,37.7725],[-122.4195,37.7705]]]}}
+]
+}
